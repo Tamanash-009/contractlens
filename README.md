@@ -50,6 +50,8 @@ Open http://127.0.0.1:4174. Serve at localhost or HTTPS to enable the service wo
 
 ## Architecture
 
+![ContractLens architecture: two local OpenAPI JSON files become bounded models, heuristic findings, human review decisions, and redacted export, with offline service worker support](docs/architecture.svg)
+
 ```mermaid
 flowchart LR
   A[Baseline & candidate JSON] --> B[Bounded parser]
