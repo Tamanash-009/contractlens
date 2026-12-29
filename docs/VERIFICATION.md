@@ -1,0 +1,3 @@
+# Verification
+
+Fresh recovered implementation, not the exact previous temporary package. Static build passed. 18/18 model checks and 24/24 actual Chromium browser checks passed. Synthetic baseline and candidate yielded 10 concrete findings (5 potential risks, 1 manual-review signal, 4 additions), verified actual JSON and Markdown downloads with decision and source identifiers omitted. Hostile path inert, remote reference not fetched, offline cold reload and actual export, 320/390/768 widths, no uncaught page errors. Four authentic screenshots. Not a formal compatibility proof; no physical device/mobile install, Safari/Firefox, public deployment or formal accessibility conformance verified.
