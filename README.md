@@ -1,5 +1,7 @@
 # ContractLens
 
+[Live application](https://contractlens-dusky.vercel.app) · [Source repository](https://github.com/Tamanash-009/contractlens)
+
 **Review the contract before release.** A local-first OpenAPI JSON comparison and review desk for developers, code reviewers, and student project teams.
 
 ![Desktop review with a synthetic API comparison](docs/previews/desktop-review.png)
@@ -61,6 +63,8 @@ Not a full standards validator, schema resolver, formal API compatibility checke
 - `python3 tests/browser.py`: 24/24 actual Chromium checks passed (requires Playwright; set `CHROMIUM_PATH` to an installed Chromium executable when necessary).
 - Browser checks cover synthetic comparison (3 → 3 operations, 5 potential-risk, 1 manual-review, 4 additions), filters, decisions, real JSON/Markdown downloads, source replacement and invalidation, literal hostile content, no external references fetched, redacted exports, offline reload/export, 320/390/768px layouts and no uncaught errors.
 
-Four genuine screenshots included. No physical mobile installation, formal accessibility conformance, hosted deployment or cross-browser behavior has been verified.
+Hosted verification: all 12 deployed static assets are byte-exact to the tested build. Signed-out hosted Chromium at 390 px: 10 synthetic findings, changed review decision, actual redacted JSON download, then cold offline reload and Markdown download. Same-origin requests and no uncaught page errors.
+
+Four genuine screenshots included. No physical mobile installation, formal accessibility conformance, or cross-browser behavior has been verified.
 
 MIT licensed. Synthetic demonstration and original graphic assets included.
