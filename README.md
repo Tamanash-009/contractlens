@@ -1,20 +1,30 @@
 # ContractLens
 
-[Live application](https://contractlens-dusky.vercel.app) · [Source repository](https://github.com/Tamanash-009/contractlens)
+**[Launch ContractLens →](https://contractlens-dusky.vercel.app/)** · [Source repository](https://github.com/Tamanash-009/contractlens) · No sign-in or API key
 
 **Review the contract before release.** A local-first OpenAPI JSON comparison and review desk for developers, code reviewers, and student project teams.
 
 ![Desktop review with a synthetic API comparison](docs/previews/desktop-review.png)
 
-<details><summary>Mobile workspace</summary>
-
-![Mobile import workflow](docs/previews/mobile-empty.png)
-
-</details>
+<img src="docs/previews/mobile-empty.png" width="390" alt="Actual ContractLens mobile import workspace" />
 
 ## The problem
 
 A release can change API operations, required parameters, response codes or data shapes without making the risk obvious in a textual diff. ContractLens groups changes into a reviewable list and provides a human decision step. An explicit redacted export is designed for sharing progress without exposing private API paths or values.
+
+## Who it helps
+
+| Audience | Practical benefit |
+| --- | --- |
+| Frontend and backend developers | Identify potentially risky contract changes before integration. |
+| Pull-request reviewers | Record decisions and unresolved items instead of relying on a raw textual diff. |
+| Student and project teams | Practise contract review using a synthetic API without uploading project files. |
+
+## Try a review
+
+1. Open the [live demo](https://contractlens-dusky.vercel.app/) and load the synthetic comparison, or choose two OpenAPI JSON files.
+2. Review the findings; filter by severity and set a decision for each relevant item.
+3. Export a strictly redacted JSON or Markdown summary and manually verify high-risk changes against the source.
 
 ## What it does
 
